@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.js": "/wardManager/static/js/main.d54f865b.js",
+    "main.js": "/wardManager/static/js/main.49fe283e.js",
     "index.html": "/wardManager/index.html",
-    "main.d54f865b.js.map": "/wardManager/static/js/main.d54f865b.js.map"
+    "main.49fe283e.js.map": "/wardManager/static/js/main.49fe283e.js.map"
   },
   "entrypoints": [
-    "static/js/main.d54f865b.js"
+    "static/js/main.49fe283e.js"
   ]
 }
